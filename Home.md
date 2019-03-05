@@ -1,4 +1,3 @@
-![](https://github.com/jpazvd/wbopendata/blob/master/doc/wbopendata_10.png)       
 
  # Example 1
 
@@ -346,10 +345,8 @@ file C:\Users\wb255520\AppData\Local\Temp\ST_7b3c_000003.tmp saved
 &gt;  J.P. (2011) wbopendata: Stata module to " "access World Bank databases, Statistical Software Components 
 &gt; S457234 Boston College Department of Economics.")
 
-</samp></pre>
-<figure id="fig-8">
-<a href=https://github.com/jpazvd/wbopendata/blob/master/doc/wbopendata_10.png"><img alt="wbopendata_8.png" src="wbopendata_8.png"/></a>
-</figure>
+![](https://github.com/jpazvd/wbopendata/blob/master/doc/wbopendata_8.png)  
+
         # Example 8
 
         Bencharmk latest poverty levels by percapital income, highlighting single 
@@ -451,7 +448,7 @@ Metadata: ny.gdp.pcap.pp.kd
 &gt;                 note("Source: `r(source1)' using WBOPENDATA")
 </samp></pre>
 <figure id="fig-9">
-<a href="wbopendata_9.png"><img alt="wbopendata_9.png" src="wbopendata_9.png"/></a>
+![](https://github.com/jpazvd/wbopendata/blob/master/doc/wbopendata_9.png)  
 </figure>
 
         # Exercise 9
@@ -527,7 +524,7 @@ Metadata: si.pov.dday
 &gt; ment of Economics.", size(*.7))
 </samp></pre>
 <figure id="fig-10">
-<a href="wbopendata_10.png"><img alt="wbopendata_10.png" src="wbopendata_10.png"/></a>
+![](https://github.com/jpazvd/wbopendata/blob/master/doc/wbopendata_10.png)  
 </figure>
 
         # Exercise 10
