@@ -154,6 +154,7 @@ Metadata: ag.agr.trac.no
        1969 |          1       10.00      100.00
 ------------+-----------------------------------
       Total |         10      100.00
+
 </samp></pre>
 ### Example 5
 
@@ -453,11 +454,6 @@ Metadata: ny.gdp.pcap.pp.kd
 &gt;                 note("Source: `r(source1)' using WBOPENDATA")
 
 </samp></pre>
-<figure id="fig-9">
-![](https://github.com/jpazvd/wbopendata/blob/master/doc/wbopendata_9.png)  
-</figure>
-
-</samp></pre>
 ![](https://github.com/jpazvd/wbopendata/blob/master/doc/wbopendata_9.png)  
 
 </samp></pre>
@@ -532,12 +528,12 @@ Metadata: si.pov.dday
 &gt;        legend(off) note("Source: World Development Indicators using Azevedo, J.P. (2011) wbopendata: Stat
 &gt; a module to " "access World Bank databases, Statistical Software Components S457234 Boston College Depart
 &gt; ment of Economics.", size(*.7))
-</samp></pre>
-<figure id="fig-10">
-![](https://github.com/jpazvd/wbopendata/blob/master/doc/wbopendata_10.png)  
-</figure>
 
-        # Exercise 10
+</samp></pre>
+![](https://github.com/jpazvd/wbopendata/blob/master/doc/wbopendata_10.png)  
+
+</samp></pre>
+### Exercise 10
 
         Benchmark MDG progress using 2008 as cutoff value
 
@@ -647,12 +643,13 @@ Metadata: si.pov.dday
 &gt;            note("Source: World Development Indicators (latest available year: 2008) using Azevedo, J.P. (
 &gt; 2011) wbopendata: Stata module to " "access World Bank databases, Statistical Software Components S457234
 &gt;  Boston College Department of Economics.", size(*.7))
-</samp></pre>
-<figure id="fig-11">
-<a href="wbopendata_11.png"><img alt="wbopendata_11.png" src="wbopendata_11.png"/></a>
-</figure>
 
-        # Exercise 11
+</samp></pre>
+![](https://github.com/jpazvd/wbopendata/blob/master/doc/wbopendata_11.png)  
+
+
+</samp></pre>
+### Exercise 11
 
         Bencharmk latest poverty levels by percapital income, highlighting regional 
 		averages
@@ -757,7 +754,7 @@ Metadata: ny.gdp.pcap.pp.kd
 &gt;                 note("Source: World Development Indicators (latest available year as off `time') using Az
 &gt; evedo, J.P. (2011) wbopendata: Stata" "module to access World Bank databases, Statistical Software Compon
 &gt; ents S457234 Boston College Department of Economics.", size(*.7))
+
 </samp></pre>
-<figure id="fig-12">
-<a href="wbopendata_12.png"><img alt="wbopendata_12.png" src="wbopendata_12.png"/></a>
+![](https://github.com/jpazvd/wbopendata/blob/master/doc/wbopendata_12.png)  
 </figure>
