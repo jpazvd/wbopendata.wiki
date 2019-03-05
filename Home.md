@@ -20,8 +20,8 @@
         TM.VAL.MRCH.R6.ZS |          1       10.00      100.00
 --------------------------+-----------------------------------
                     Total |         10      100.00
-</samp></pre>
-        # Example 2
+
+### Example 2
 
        Download all WDI indicators of particular topic
 		
