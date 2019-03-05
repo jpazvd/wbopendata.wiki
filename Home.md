@@ -1,3 +1,4 @@
+</samp></pre>
  ### Example 1
 
         Download all WDI indiators for a single country (i.e. China)
@@ -21,6 +22,7 @@
 --------------------------+-----------------------------------
                     Total |         10      100.00
 
+</samp></pre>
 ### Example 2
 
        Download all WDI indicators of particular topic
@@ -44,7 +46,7 @@
 ------------------+-----------------------------------
             Total |         10      100.00
 </samp></pre>
-        # Example 3
+   ### Example 3
 
         Download specific indicator [ag.agr.trac.no]
 
