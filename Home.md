@@ -1,4 +1,6 @@
-        # Example 1
+![](https://github.com/jpazvd/wbopendata/blob/master/doc/wbopendata_10.png)       
+
+ # Example 1
 
         Download all WDI indiators for a single country (i.e. China)
 
