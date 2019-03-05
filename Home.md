@@ -1,14 +1,3 @@
-<pre id="stlog-1" class="stlog"><samp>. which wbopendata
-.\w\wbopendata.ado
-*! v14.1        19Jan2019               by Joao Pedro Azevedo 
-
-. which _query
-.\_\_query.ado
-*! v 14.1       18Jan2019               by Joao Pedro Azevedo                     
-
-. which wbopendata.sthlp
-.\w\wbopendata.sthlp
-</samp></pre>
         # Example 1
 
         Download all WDI indiators for a single country (i.e. China)
@@ -354,9 +343,10 @@ file C:\Users\wb255520\AppData\Local\Temp\ST_7b3c_000003.tmp saved
 &gt;                 note("Source: World Development Indicators (latest available year: `avg') using  Azevedo,
 &gt;  J.P. (2011) wbopendata: Stata module to " "access World Bank databases, Statistical Software Components 
 &gt; S457234 Boston College Department of Economics.")
+
 </samp></pre>
 <figure id="fig-8">
-<a href="wbopendata_8.png"><img alt="wbopendata_8.png" src="wbopendata_8.png"/></a>
+<a href=https://github.com/jpazvd/wbopendata/blob/master/doc/wbopendata_10.png"><img alt="wbopendata_8.png" src="wbopendata_8.png"/></a>
 </figure>
         # Example 8
 
