@@ -100,7 +100,7 @@ Metadata: ag.agr.trac.no
 ----------------------------------------+-----------------------------------
                                   Total |         10      100.00
 </samp></pre>
-        # Example 4
+### Example 4
 
         Download specific indicator and report in long format [ag.agr.trac.no]
 
@@ -155,7 +155,7 @@ Metadata: ag.agr.trac.no
 ------------+-----------------------------------
       Total |         10      100.00
 </samp></pre>
-        # Example 5
+### Example 5
 
         Download specific indicator for specific countries, and report in long 
 		format [ag.agr.trac.no]
@@ -203,7 +203,7 @@ Channel Islands |          1       20.00       60.00
 ----------------+-----------------------------------
           Total |          5      100.00
 </samp></pre>
-        # Example 6
+### Example 6
 
         Download specific indicator, for specific countries and year, and report 
 		in long format [ag.agr.trac.no]
@@ -277,8 +277,9 @@ Metadata: sp.pop.0610.fe.un
       2010 |         1          1          1          1 |         4 
 -----------+--------------------------------------------+----------
      Total |        11         11         11         11 |        44 
+
 </samp></pre>
-        # Example 7
+### Example 7
 
         Map latest values of global mobile phone coverage
 
@@ -346,9 +347,12 @@ file C:\Users\wb255520\AppData\Local\Temp\ST_7b3c_000003.tmp saved
 &gt;  J.P. (2011) wbopendata: Stata module to " "access World Bank databases, Statistical Software Components 
 &gt; S457234 Boston College Department of Economics.")
 
+
+</samp></pre>
 ![](https://github.com/jpazvd/wbopendata/blob/master/doc/wbopendata_8.png)  
 
-        # Example 8
+</samp></pre>
+### Example 8
 
         Bencharmk latest poverty levels by percapital income, highlighting single 
 		country
@@ -447,12 +451,17 @@ Metadata: ny.gdp.pcap.pp.kd
 &gt;                 xtitle("`r(xlabel1)'" "`r(xlabel2)'" "`r(xlabel3)'") ///
 &gt;                 ytitle("`r(ylabel1)'" "`r(ylabel2)'" "`r(ylabel3)'") ///
 &gt;                 note("Source: `r(source1)' using WBOPENDATA")
+
 </samp></pre>
 <figure id="fig-9">
 ![](https://github.com/jpazvd/wbopendata/blob/master/doc/wbopendata_9.png)  
 </figure>
 
-        # Exercise 9
+</samp></pre>
+![](https://github.com/jpazvd/wbopendata/blob/master/doc/wbopendata_9.png)  
+
+</samp></pre>
+### Exercise 9
 
         Benchmark epsiodes of poveryt reduction by Region
 
